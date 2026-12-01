@@ -1,0 +1,33 @@
+{
+  "name": "Totem Ração — entrada dos animais",
+  "schema": "production-brief-v1",
+  "note": "Brief de produção para uso manual no compositor; não é um payload de API.",
+  "modelPreference": [
+    "Kling 3",
+    "Wan",
+    "LTX"
+  ],
+  "media": {
+    "startFrame": "Cenário sem animais em primeiro plano, mesma câmera e iluminação",
+    "endFrame": "Imagem original do Totem, sem controles de interface sobrepostos"
+  },
+  "settings": {
+    "durationSeconds": 10,
+    "aspectRatio": "16:9",
+    "audio": false
+  },
+  "prompt": "Locked camera, photorealistic rustic pet store. A golden retriever and tabby cat walk naturally toward the foreground, settle beside each other and match the supplied final reference composition. Blue budgerigar gently turns its head on the perch; goldfish swim naturally in aquarium. Preserve anatomy, lighting, background geometry and camera framing. No cuts, zoom, text, buttons, flickering or morphing. End with the exact reference pose. Silent.",
+  "negativePrompt": "Extra limbs, distorted paws, sliding feet, changing identity, camera motion, text, UI, abrupt cuts",
+  "acceptance": [
+    "Natural gait and contact shadows",
+    "Final frame matches reference",
+    "Stable background",
+    "No interface controls baked into video"
+  ],
+  "integration": {
+    "intro": "intro.mp4",
+    "idle": "idle.mp4",
+    "poster": "poster.webp",
+    "behavior": "Play intro once, then idle loop; controls remain separate and active; fallback to poster on failure."
+  }
+}
